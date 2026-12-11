@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Yesterday I shipped the deploy in 4 minutes. Today: explaining it. "
-    "Blocker: past-me spent 128k context tokens and left only: "
-    "'trust me, it works.'"
+    "Yesterday: shipped in 4 min, zero tests. Today: rollback. "
+    "Blocker: past-me burned 128k context and left one comment: "
+    "'trust me, it works.' It did not."
 )
 
 
